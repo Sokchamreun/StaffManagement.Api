@@ -1,0 +1,14 @@
+global using Xunit;
+global using Moq;
+global using FluentAssertions;
+global using System;
+global using System.Linq;
+global using System.Linq.Expressions;
+global using System.Collections.Generic;
+global using StaffManagement.Core.BusinessObjects.DataManagements;
+global using StaffManagement.Domain;
+global using StaffManagement.Domain.Models;
+global using StaffManagement.Domain.Interfaces.Infras;
+global using StaffManagement.Module.BusinessObjects.DataManagements.Employees.Actions;
+global using StaffManagement.Module.BusinessObjects.DataManagements.Employees.Models;
+global using StaffManagement.Module.BusinessObjects.DataManagements.Employees.Repositories;
